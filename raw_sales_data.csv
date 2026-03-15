@@ -1,0 +1,23 @@
+deal_id,account_name,industry,region,segment,stage,deal_value,probability,close_date,owner,product_count,nrr_estimate
+DEAL-1001,TechFlow Inc.,SaaS,West,Enterprise,Closed Won,280000,60,2024-02-15,Anna D.,4,
+DEAL-1002,NovaPower Corp.,EV / Energy,East,Enterprise,Closed Won,"$520,000",80,2024/01/31,Anna D.,4,112
+DEAL-1003,DataBridge Ltd.,Analytics,West,Mid-Market,Closed Lost,95000,30,30-03-2024,Anna D.,1,126
+DEAL-1004,CloudNine Systems,Cloud Infra,Central,Enterprise,Proposal,410000,100,2023-12-31,Anna D.,4,107
+DEAL-1005,Vertex Solutions,Manufacturing,East,Mid-Market,Negotiation,"175,000",55,2024-02-28,Anna D.,3,105
+DEAL-1006,AlphaGrid Energy,EV/Energy,West,Enterprise,Closed Won,640000,75,2024-02-10,Anna D.,1,121
+DEAL-1007,SkyTech Partners,saas,East,SMB,Discovery,60000,25,2024-04-15,anna d.,2,
+DEAL-1008,Redstone Dynamics,Industrial,Central,Enterprise,Closed Won,320000,100,2023-11-30,ANNA D.,1,127
+DEAL-1009,Lumina Analytics,Analytics,West,Mid-Market,Proposal,230000,65,2024-02-20,Anna D.,3,119
+DEAL-1010,CoreLink Systems,Cloud Infra,East,Enterprise,Negotiation,"480,000",85,2024-01-28,Anna D.,3,132
+DEAL-1011,PrecisionMfg Co.,manufacturing,Central,SMB,Discovery,,20,2024-04-30,Anna D.,1,110
+DEAL-1012,FusionTech,SaaS,West,Mid-Market,Closed Won,195000,100,2023-12-15,Anna D.,4,113
+DEAL-1013,OmniPower Ltd.,EV / Energy,East,Mid-Market,Proposal,310000,50,2024-03-15,Anna D.,1,129
+DEAL-1014,ClearVision AI,Analytics,West,Mid-Market,Closed Lost,145000,0,2023-12-31,Anna D.,2,
+DEAL-1015,Summit Industrial,Industrial,Central,Enterprise,Negotiation,260000,70,2024-02-05,Anna D.,2,
+DEAL-1016,BlueSky Tech,SaaS,West,SMB,Discovery,55000,15,2024-05-20,Anna D.,1,130
+DEAL-1017,Nexus Energy,EV/Energy,East,Mid-Market,Closed Won,385000,100,2024-01-15,Anna D.,1,122
+DEAL-1018,Ironclad Systems,Cloud Infra,Central,Enterprise,Negotiation,510000,80,2024-03-01,Anna D.,1,117
+DEAL-1019,Apex Analytics,Analytics,West,Mid-Market,Proposal,215000,55,2024-04-10,Anna D.,1,131
+DEAL-1020,PulseGrid Corp.,Industrial,East,Enterprise,Closed Won,420000,100,2024-02-25,Anna D.,4,132
+DEAL-1004-DUP,CloudNine Systems,Cloud Infra,Central,Enterprise,Proposal,410000,100,2023-12-31,Anna D.,4,107
+DEAL-1008-DUP,Redstone Dynamics,Industrial,Central,Enterprise,Closed Won,320000,100,2023-11-30,ANNA D.,1,127
